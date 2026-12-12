@@ -1,0 +1,4 @@
+# Optional input reconstruction, with the benchmark requirements already installed.
+pyarrow==22.0.0
+arabic-reshaper==3.0.0
+python-bidi==0.6.7
