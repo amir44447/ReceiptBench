@@ -1,0 +1,645 @@
+{
+  "benchmark": "ReceiptBench/v1",
+  "baseline": "tesseract-total-rules/v1",
+  "manifest_sha256": "8479efa078578e6b63a73f6a691af99e8bafd2c3985ca987bcf5c6b078f59571",
+  "summary": {
+    "en": {
+      "documents": 20,
+      "exact": 11,
+      "predicted": 19,
+      "exact_match": 0.55,
+      "outcomes": {
+        "exact": 11,
+        "no_total_label": 1,
+        "wrong_amount": 8
+      }
+    },
+    "fa": {
+      "documents": 20,
+      "exact": 14,
+      "predicted": 19,
+      "exact_match": 0.7,
+      "outcomes": {
+        "amount_unreadable": 1,
+        "exact": 14,
+        "wrong_amount": 5
+      }
+    },
+    "all": {
+      "documents": 40,
+      "exact": 25,
+      "predicted": 38,
+      "exact_match": 0.625,
+      "outcomes": {
+        "amount_unreadable": 1,
+        "exact": 25,
+        "no_total_label": 1,
+        "wrong_amount": 13
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "X51005444045",
+      "language": "en",
+      "image": "data/en/X51005444045.jpg",
+      "currency": null,
+      "expected": "11.40",
+      "predicted": "11.40",
+      "outcome": "exact",
+      "evidence": "Total Sales (Inclusive GST) RM = 11.40 |"
+    },
+    {
+      "id": "X51005605335",
+      "language": "en",
+      "image": "data/en/X51005605335.jpg",
+      "currency": null,
+      "expected": "21.00",
+      "predicted": "21.00",
+      "outcome": "exact",
+      "evidence": "Total RM 21.00"
+    },
+    {
+      "id": "X51005663297",
+      "language": "en",
+      "image": "data/en/X51005663297.jpg",
+      "currency": null,
+      "expected": "599.45",
+      "predicted": "565.60",
+      "outcome": "wrong_amount",
+      "evidence": "| Total Sales (Excluding GST). 565.60"
+    },
+    {
+      "id": "X51005663311",
+      "language": "en",
+      "image": "data/en/X51005663311.jpg",
+      "currency": null,
+      "expected": "7.00",
+      "predicted": "7.00",
+      "outcome": "exact",
+      "evidence": "Total Incl. of GST 7.00 |"
+    },
+    {
+      "id": "X51005711441",
+      "language": "en",
+      "image": "data/en/X51005711441.jpg",
+      "currency": null,
+      "expected": "6.70",
+      "predicted": "6.70",
+      "outcome": "exact",
+      "evidence": "TOTAL: 6.70"
+    },
+    {
+      "id": "X51005757346",
+      "language": "en",
+      "image": "data/en/X51005757346.jpg",
+      "currency": null,
+      "expected": "26.10",
+      "predicted": "1.48",
+      "outcome": "wrong_amount",
+      "evidence": "GST @6% included in total RM 1.48"
+    },
+    {
+      "id": "X51006334926",
+      "language": "en",
+      "image": "data/en/X51006334926.jpg",
+      "currency": null,
+      "expected": "29.30",
+      "predicted": "1.66",
+      "outcome": "wrong_amount",
+      "evidence": "TOTAL INCLUDES 6% GST 1.66 ri"
+    },
+    {
+      "id": "X51006401869",
+      "language": "en",
+      "image": "data/en/X51006401869.jpg",
+      "currency": null,
+      "expected": "19.20",
+      "predicted": null,
+      "outcome": "no_total_label",
+      "evidence": null
+    },
+    {
+      "id": "X51006414711",
+      "language": "en",
+      "image": "data/en/X51006414711.jpg",
+      "currency": null,
+      "expected": "30.90",
+      "predicted": "30.30",
+      "outcome": "wrong_amount",
+      "evidence": "| Grand Total : 30.30"
+    },
+    {
+      "id": "X51006466056",
+      "language": "en",
+      "image": "data/en/X51006466056.jpg",
+      "currency": null,
+      "expected": "11.25",
+      "predicted": "3",
+      "outcome": "wrong_amount",
+      "evidence": "Item Total 3"
+    },
+    {
+      "id": "X51006555570",
+      "language": "en",
+      "image": "data/en/X51006555570.jpg",
+      "currency": null,
+      "expected": "78.10",
+      "predicted": "4.04",
+      "outcome": "wrong_amount",
+      "evidence": "TAX TOTAL: 4.04 |"
+    },
+    {
+      "id": "X51006556815",
+      "language": "en",
+      "image": "data/en/X51006556815.jpg",
+      "currency": null,
+      "expected": "54.15",
+      "predicted": "54.15",
+      "outcome": "exact",
+      "evidence": "Total Payable: 54.15"
+    },
+    {
+      "id": "X51006619496",
+      "language": "en",
+      "image": "data/en/X51006619496.jpg",
+      "currency": null,
+      "expected": "61.65",
+      "predicted": "61.65",
+      "outcome": "exact",
+      "evidence": "Total Sales (Inclusive 65T) RM 61.65"
+    },
+    {
+      "id": "X51006912972",
+      "language": "en",
+      "image": "data/en/X51006912972.jpg",
+      "currency": null,
+      "expected": "8.20",
+      "predicted": "8.20",
+      "outcome": "exact",
+      "evidence": "Total Amount: $8.20"
+    },
+    {
+      "id": "X51006913028",
+      "language": "en",
+      "image": "data/en/X51006913028.jpg",
+      "currency": null,
+      "expected": "8.70",
+      "predicted": "8.70",
+      "outcome": "exact",
+      "evidence": "| Total Amount: $8.70 ."
+    },
+    {
+      "id": "X51007103681",
+      "language": "en",
+      "image": "data/en/X51007103681.jpg",
+      "currency": null,
+      "expected": "2.10",
+      "predicted": "0.12",
+      "outcome": "wrong_amount",
+      "evidence": "GST @8% included in total RM 0.12"
+    },
+    {
+      "id": "X51007339107",
+      "language": "en",
+      "image": "data/en/X51007339107.jpg",
+      "currency": null,
+      "expected": "14.90",
+      "predicted": "14.90",
+      "outcome": "exact",
+      "evidence": "Total 14.90"
+    },
+    {
+      "id": "X51008123586",
+      "language": "en",
+      "image": "data/en/X51008123586.jpg",
+      "currency": null,
+      "expected": "7.70",
+      "predicted": "7.70",
+      "outcome": "exact",
+      "evidence": "GRAND TOTAL 7.70"
+    },
+    {
+      "id": "X51008142063",
+      "language": "en",
+      "image": "data/en/X51008142063.jpg",
+      "currency": null,
+      "expected": "404.39",
+      "predicted": "2.89",
+      "outcome": "wrong_amount",
+      "evidence": "Total: __ 381.50 £2.89 |"
+    },
+    {
+      "id": "X51008164996",
+      "language": "en",
+      "image": "data/en/X51008164996.jpg",
+      "currency": null,
+      "expected": "58.00",
+      "predicted": "58.00",
+      "outcome": "exact",
+      "evidence": "TOTAL: 58.00 |"
+    },
+    {
+      "id": "inv_003",
+      "language": "fa",
+      "image": "data/fa/inv_003.png",
+      "currency": "IRR",
+      "expected": "133394602",
+      "predicted": "133394603",
+      "outcome": "wrong_amount",
+      "evidence": "مبلغ قابل پرداخت: 133,394,603 ریال"
+    },
+    {
+      "id": "inv_008",
+      "language": "fa",
+      "image": "data/fa/inv_008.png",
+      "currency": "IRR",
+      "expected": "59723875",
+      "predicted": "599723875",
+      "outcome": "wrong_amount",
+      "evidence": "مبلغ قابل پرداخت: 599,723,875 ریال"
+    },
+    {
+      "id": "inv_009",
+      "language": "fa",
+      "image": "data/fa/inv_009.png",
+      "currency": "IRR",
+      "expected": "274300518",
+      "predicted": "274300518",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 274,300,518 ریال"
+    },
+    {
+      "id": "inv_011",
+      "language": "fa",
+      "image": "data/fa/inv_011.png",
+      "currency": "IRR",
+      "expected": "343310296",
+      "predicted": "6",
+      "outcome": "wrong_amount",
+      "evidence": "مبلغ قابل پرداخت: 6 PEP, ریال"
+    },
+    {
+      "id": "inv_012",
+      "language": "fa",
+      "image": "data/fa/inv_012.png",
+      "currency": "IRR",
+      "expected": "392414216",
+      "predicted": "392414216",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 392,414,216 ریال"
+    },
+    {
+      "id": "inv_013",
+      "language": "fa",
+      "image": "data/fa/inv_013.png",
+      "currency": "IRR",
+      "expected": "505972772",
+      "predicted": "505972772",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 505,972,772 ریال"
+    },
+    {
+      "id": "inv_014",
+      "language": "fa",
+      "image": "data/fa/inv_014.png",
+      "currency": "IRR",
+      "expected": "270780854",
+      "predicted": null,
+      "outcome": "amount_unreadable",
+      "evidence": "مبلغ قابل پرداخت: PV0,VAc, AO ریال"
+    },
+    {
+      "id": "inv_018",
+      "language": "fa",
+      "image": "data/fa/inv_018.png",
+      "currency": "IRR",
+      "expected": "406078929",
+      "predicted": "406078929",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 406,078,929 ریال"
+    },
+    {
+      "id": "inv_019",
+      "language": "fa",
+      "image": "data/fa/inv_019.png",
+      "currency": "IRR",
+      "expected": "162129097",
+      "predicted": "162129097",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 162,129,097 ریال"
+    },
+    {
+      "id": "inv_021",
+      "language": "fa",
+      "image": "data/fa/inv_021.png",
+      "currency": "IRR",
+      "expected": "160455040",
+      "predicted": "160455040",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 160,455,040 ریال"
+    },
+    {
+      "id": "inv_022",
+      "language": "fa",
+      "image": "data/fa/inv_022.png",
+      "currency": "IRR",
+      "expected": "442594482",
+      "predicted": "442594482",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 442,594,482 ریال"
+    },
+    {
+      "id": "inv_023",
+      "language": "fa",
+      "image": "data/fa/inv_023.png",
+      "currency": "IRR",
+      "expected": "133794159",
+      "predicted": "133794159",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 133,794,159 ریال"
+    },
+    {
+      "id": "inv_027",
+      "language": "fa",
+      "image": "data/fa/inv_027.png",
+      "currency": "IRR",
+      "expected": "427208695",
+      "predicted": "427308695",
+      "outcome": "wrong_amount",
+      "evidence": "مبلغ قابل پرداخت: 427,308,695 Jl)"
+    },
+    {
+      "id": "inv_028",
+      "language": "fa",
+      "image": "data/fa/inv_028.png",
+      "currency": "IRR",
+      "expected": "455225747",
+      "predicted": "455225747",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 455,225,747 ریال"
+    },
+    {
+      "id": "inv_029",
+      "language": "fa",
+      "image": "data/fa/inv_029.png",
+      "currency": "IRR",
+      "expected": "259869972",
+      "predicted": "259869972",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 259,869,972 ریال"
+    },
+    {
+      "id": "inv_037",
+      "language": "fa",
+      "image": "data/fa/inv_037.png",
+      "currency": "IRR",
+      "expected": "80583310",
+      "predicted": "80583310",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 80,583,310 ریال"
+    },
+    {
+      "id": "inv_039",
+      "language": "fa",
+      "image": "data/fa/inv_039.png",
+      "currency": "IRR",
+      "expected": "321040297",
+      "predicted": "3",
+      "outcome": "wrong_amount",
+      "evidence": "مبلغ قابل پرداخت: 7 3( ریال"
+    },
+    {
+      "id": "inv_042",
+      "language": "fa",
+      "image": "data/fa/inv_042.png",
+      "currency": "IRR",
+      "expected": "17759024",
+      "predicted": "17759024",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 17,759,024 ریال"
+    },
+    {
+      "id": "inv_046",
+      "language": "fa",
+      "image": "data/fa/inv_046.png",
+      "currency": "IRR",
+      "expected": "321003925",
+      "predicted": "321003925",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 321,003,925 ریال"
+    },
+    {
+      "id": "inv_049",
+      "language": "fa",
+      "image": "data/fa/inv_049.png",
+      "currency": "IRR",
+      "expected": "246022651",
+      "predicted": "246022651",
+      "outcome": "exact",
+      "evidence": "مبلغ قابل پرداخت: 246,022,651 ریال"
+    }
+  ],
+  "original_docflow": [
+    {
+      "id": "inv_003",
+      "language": "fa",
+      "image": "data/fa-original/inv_003.png",
+      "currency": "IRR",
+      "expected": "133394602",
+      "predicted": "133394602",
+      "outcome": "exact",
+      "evidence": "Grand Total: 133394602 IRR"
+    },
+    {
+      "id": "inv_008",
+      "language": "fa",
+      "image": "data/fa-original/inv_008.png",
+      "currency": "IRR",
+      "expected": "59723875",
+      "predicted": "59723875",
+      "outcome": "exact",
+      "evidence": "Grand Total: 59723875 IRR"
+    },
+    {
+      "id": "inv_009",
+      "language": "fa",
+      "image": "data/fa-original/inv_009.png",
+      "currency": "IRR",
+      "expected": "274300518",
+      "predicted": "274300518",
+      "outcome": "exact",
+      "evidence": "Grand Total: 274300518 IRR"
+    },
+    {
+      "id": "inv_011",
+      "language": "fa",
+      "image": "data/fa-original/inv_011.png",
+      "currency": "IRR",
+      "expected": "343310296",
+      "predicted": "343310296",
+      "outcome": "exact",
+      "evidence": "Grand Total: 343310296 IRR"
+    },
+    {
+      "id": "inv_012",
+      "language": "fa",
+      "image": "data/fa-original/inv_012.png",
+      "currency": "IRR",
+      "expected": "392414216",
+      "predicted": "392414216",
+      "outcome": "exact",
+      "evidence": "Grand Total: 392414216 IRR"
+    },
+    {
+      "id": "inv_013",
+      "language": "fa",
+      "image": "data/fa-original/inv_013.png",
+      "currency": "IRR",
+      "expected": "505972772",
+      "predicted": "505972772",
+      "outcome": "exact",
+      "evidence": "Grand Total: 505972772 IRR"
+    },
+    {
+      "id": "inv_014",
+      "language": "fa",
+      "image": "data/fa-original/inv_014.png",
+      "currency": "IRR",
+      "expected": "270780854",
+      "predicted": "270780854",
+      "outcome": "exact",
+      "evidence": "Grand Total: 270780854 IRR"
+    },
+    {
+      "id": "inv_018",
+      "language": "fa",
+      "image": "data/fa-original/inv_018.png",
+      "currency": "IRR",
+      "expected": "406078929",
+      "predicted": "406078929",
+      "outcome": "exact",
+      "evidence": "Grand Total: 406078929 IRR"
+    },
+    {
+      "id": "inv_019",
+      "language": "fa",
+      "image": "data/fa-original/inv_019.png",
+      "currency": "IRR",
+      "expected": "162129097",
+      "predicted": "162129097",
+      "outcome": "exact",
+      "evidence": "Grand Total: 162129097 IRR"
+    },
+    {
+      "id": "inv_021",
+      "language": "fa",
+      "image": "data/fa-original/inv_021.png",
+      "currency": "IRR",
+      "expected": "160455040",
+      "predicted": "160455040",
+      "outcome": "exact",
+      "evidence": "Grand Total: 160455040 IRR"
+    },
+    {
+      "id": "inv_022",
+      "language": "fa",
+      "image": "data/fa-original/inv_022.png",
+      "currency": "IRR",
+      "expected": "442594482",
+      "predicted": "442594482",
+      "outcome": "exact",
+      "evidence": "Grand Total: 442594482 IRR"
+    },
+    {
+      "id": "inv_023",
+      "language": "fa",
+      "image": "data/fa-original/inv_023.png",
+      "currency": "IRR",
+      "expected": "133794159",
+      "predicted": "133794159",
+      "outcome": "exact",
+      "evidence": "Grand Total: 133794159 IRR"
+    },
+    {
+      "id": "inv_027",
+      "language": "fa",
+      "image": "data/fa-original/inv_027.png",
+      "currency": "IRR",
+      "expected": "427208695",
+      "predicted": "427208695",
+      "outcome": "exact",
+      "evidence": "Grand Total: 427208695 IRR"
+    },
+    {
+      "id": "inv_028",
+      "language": "fa",
+      "image": "data/fa-original/inv_028.png",
+      "currency": "IRR",
+      "expected": "455225747",
+      "predicted": "455225747",
+      "outcome": "exact",
+      "evidence": "Grand Total: 455225747 IRR"
+    },
+    {
+      "id": "inv_029",
+      "language": "fa",
+      "image": "data/fa-original/inv_029.png",
+      "currency": "IRR",
+      "expected": "259869972",
+      "predicted": "259869972",
+      "outcome": "exact",
+      "evidence": "Grand Total: 259869972 IRR"
+    },
+    {
+      "id": "inv_037",
+      "language": "fa",
+      "image": "data/fa-original/inv_037.png",
+      "currency": "IRR",
+      "expected": "80583310",
+      "predicted": "80583310",
+      "outcome": "exact",
+      "evidence": "Grand Total: 80583310 IRR"
+    },
+    {
+      "id": "inv_039",
+      "language": "fa",
+      "image": "data/fa-original/inv_039.png",
+      "currency": "IRR",
+      "expected": "321040297",
+      "predicted": "321040297",
+      "outcome": "exact",
+      "evidence": "Grand Total: 321040297 IRR"
+    },
+    {
+      "id": "inv_042",
+      "language": "fa",
+      "image": "data/fa-original/inv_042.png",
+      "currency": "IRR",
+      "expected": "17759024",
+      "predicted": "17759024",
+      "outcome": "exact",
+      "evidence": "Grand Total: 17759024 IRR"
+    },
+    {
+      "id": "inv_046",
+      "language": "fa",
+      "image": "data/fa-original/inv_046.png",
+      "currency": "IRR",
+      "expected": "321003925",
+      "predicted": "321003925",
+      "outcome": "exact",
+      "evidence": "Grand Total: 321003925 IRR"
+    },
+    {
+      "id": "inv_049",
+      "language": "fa",
+      "image": "data/fa-original/inv_049.png",
+      "currency": "IRR",
+      "expected": "246022651",
+      "predicted": "246022651",
+      "outcome": "exact",
+      "evidence": "Grand Total: 246022651 IRR"
+    }
+  ]
+}
